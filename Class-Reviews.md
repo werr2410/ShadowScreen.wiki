@@ -68,7 +68,7 @@ _// execption: StringFieldIsInvalidExecption_
 
 _// set field Description_
 
-_// check '$$$' in string _
+_// check '$$$' in string_
 
 _// execption: StringFieldIsInvalidExecption_
 
