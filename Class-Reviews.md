@@ -135,6 +135,8 @@ _// execption: StringFieldIsInvalidExecption_
 
 ## Overloard operators: ## 
 
+**operator **!=**** - mark, description, title
+
 **operator **==**** - mark, description, title
 
 **operator **>**** - mark
