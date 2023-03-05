@@ -14,36 +14,20 @@ ShadowScreen::Data
 
 ## fields: ## 
 
-**QString** title 
+* QString title 
 
-**QString** description 
+* QString description 
 
-**int** mark    
+* int mark    
   
 ***
        
 ## constructors: ##
-****Reviews**(**QString** title, **QString** description, **int** mark)**
-
-_// set mark between 0 and 10_
-
-_// execption: MarkIsInvalidExecption_
-
-_// check '$$$' in strings_
-
-_// execption: StringFieldIsInvalidExecption_
+* Reviews(**QString** title, **QString** description, **int** mark)
 
 
+* Reviews**(**QString** description, **int** mark)
 
-****Reviews**(**QString** description, **int** mark)**
-
-_// set mark between 0 and 10_
-
-_// execption: MarkIsInvalidExecption_
-
-_// check '$$$' in string_
-
-_// execption: StringFieldIsInvalidExecption_
 
 
 
@@ -54,55 +38,22 @@ _// execption: StringFieldIsInvalidExecption_
 
 ## methods: ## 
 
-**void setTitle(QString title)**
+* void setTitle(QString title)
 
-_// set field Title_
+* void setDescription(QString description)
 
-_// check '$$$' in string_
+* void setMark(int mark)
 
-_// execption: StringFieldIsInvalidExecption_
-
-
-
-**void setDescription(QString description)**
-
-_// set field Description_
-
-_// check '$$$' in string_
-
-_// execption: StringFieldIsInvalidExecption_
+* QString getTitle() const
 
 
 
-**void setMark(int mark)**
-
-_// set mark between 0 and 10_
-
-_// execption: MarkIsInvalidExecption_
+* QString getDescription() const
 
 
+* int getMark() const 
 
-**QString getTitle() const**
-
-_// get title field_
-
-
-
-**QString getDescription() const**
-
-_// get description field_
-
-**int getMark() const**
-
-_// get mark field_
-
-
-
-**QString toString() const**
-
-_// get string -> "{title}$$${description}$$${mark}"_
-
-
+* QString toString() const
 ***
 
 ## Overload methods: ## 
@@ -110,39 +61,20 @@ _// get string -> "{title}$$${description}$$${mark}"_
 
 **void init(QString title, QString description, int mark)**
 
-_// set mark between 0 and 10_
-
-_// execption: MarkIsInvalidExecption_
-
-_// check '$$$' in strings_
-
-_// execption: StringFieldIsInvalidExecption_
-
-
-
 **void init(QString description, int mark)**
-
-_// set mark between 0 and 10_
-
-_// execption: MarkIsInvalidExecption_
-
-_// check '$$$' in strings_
-
-_// execption: StringFieldIsInvalidExecption_
-
 
 ***
 
 ## Overloard operators: ## 
 
-**operator **!=**** - mark, description, title
+* operator **!=** - mark, description, title
 
-**operator **==**** - mark, description, title
+* operator **==** - mark, description, title
 
-**operator **>**** - mark
+* operator **>** - mark
 
-**operator **>=**** - mark
+* operator **>=** - mark
 
-**operator **<**** - mark
+* operator **<** - mark
 
-**operator **<=**** - mark
+* operator **<=** - mark
